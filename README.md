@@ -147,11 +147,11 @@ for (const [nome, estrategia] of estrategias) {
 
 Medidos com `console.time` na mesma lista de 5 CEPs. Os valores variam com a internet, então vale rodar mais de uma vez.
 
-| Estratégia | Tempo | Observação |
-|---|---|---|
-| Sequencial | _preencher_ | Soma do tempo de todas as consultas |
-| Paralelo | _preencher_ | Aproximadamente o tempo da consulta mais lenta |
-| Lotes de 3 | _preencher_ | Dois lotes em sequência, com paralelismo dentro de cada um |
+| Estratégia | Observação |
+|---|---|
+| Sequencial | Soma do tempo de todas as consultas |
+| Paralelo | Aproximadamente o tempo da consulta mais lenta |
+| Lotes de 3 | Dois lotes em sequência, com paralelismo dentro de cada um |
 
 Em todas as estratégias o resultado esperado é o mesmo: 3 CEPs em `certos` e 2 em `falhas` (`00000000` e `abc`).
 
